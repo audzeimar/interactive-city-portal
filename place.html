@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gotowy plan spaceru po Mińsku. Odkryj Troickie Przedmieście, Prospekt Niepodległości oraz pobierz darmową mapę.">
+    <meta name="keywords" content="Mińsk, trasa turystyczna, Troickie Przedmieście, Prospekt Niepodległości, przewodnik PDF">
+    <title>Mińsk - Interaktywna trasa turystyczna</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-demo">
+
+        <header class = "fixed-header">
+        <h1>Mińsk &mdash; Serce Białorusi i miasto kontrastów</h1>
+        <nav class="css-menu">
+            <ul>
+                <li><a href="index.html">Strona główna</a>
+                    <ul>
+                        <li><a href="index.html#wprowadzenie">Sekcje strony</a>
+                            <ul>
+                                <li><a href="index.html#wprowadzenie">Klimat</a></li>
+                                <li><a href="index.html#historia">Historia</a></li>
+                                <li><a href="index.html#ciekawostki">Ciekawostki</a></li>
+                                <li><a href="index.html#gry-interaktywne">Mini-gry</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li><a href="place.html">Miejsca i pliki</a>
+                    <ul>
+                        <li><a href="place.html">Odkrywaj</a>
+                            <ul>
+                                <li><a href="place.html#plan">Plan spaceru</a></li>
+                                <li><a href="place.html#pliki">Pliki do pobrania</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li><a href="stats.html">Statystyki i tabele</a>
+                    <ul>
+                        <li><a href="stats.html#klimat">Dane</a>
+                            <ul>
+                                <li><a href="stats.html#klimat">Klimat</a></li>
+                                <li><a href="stats.html#transport">Transport</a></li>
+                                <li><a href="stats.html#restauracje">Restauracje</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li><a href="contact.html">Kontakt</a>
+                    <ul>
+                        <li><a href="contact.html">Formularze</a>
+                            <ul>
+                                <li><a href="contact.html">Dane osobowe</a></li>
+                                <li><a href="survey.html">Ankieta turystyczna</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+
+
+    <main>
+
+        <section class="text-demo">
+            <h2>Zmieść Mińsk w kieszeni</h2>
+            
+            <p>
+                Kliknij poniższą miniaturkę zdjęcia, aby otworzyć mapę ze wszystkimi atrakcjami Mińska:
+            </p>
+            <p>
+                <a href="https://mapminsk.by/ru/map/showplace/" target="_blank">
+                    <img src="img/minsk.jpg" width="280" height="280" alt="Mińsk - mapa atrakcji">
+                </a>
+            </p>
+
+            <p>
+                Ocena atrakcyjności trasy przez turystów: <mark style="background-color: pink;">9.2 / 10</mark><br>
+                Stopień trudności trasy (wskaźnik): <meter value="0.6" min="0" max="1">60%</meter>
+            </p>
+
+        </section>
+        
+
+        <section>
+            <h2>Jednodniowy plan spaceru po Mińsku</h2>
+            <p>Poniżej przedstawiamy przemyślany harmonogram zwiedzania:</p>
+
+            <ol>
+                <li>
+                    <strong>Rano: Klimatyczne stare miasto i Zbiorniki Wodne</strong>
+                    <ul>
+                        <li><strong>Troickie Przedmieście:</strong> Malownicza dzielnica z XIX-wiecznymi kolorowymi kamieniczkami.</li>
+                        <li><strong>Wyspa Męstwa i Smutku (Ostrów Łez):</strong> Miejsce pamięci usytuowane w zakolu rzeki Świsłocz.</li>
+                        <li><strong>Katedra Świętego Ducha:</strong> Główna prawosławna świątynia miasta w stylu barokowym.</li>
+                    </ul>
+                </li>
+                <li>
+                    <strong>Popołudnie: Monumentalny socrealizm i architektura</strong>
+                    <ul>
+                        <li><strong>Prospekt Niepodległości:</strong> Główna arteria o długości 15,5 km z unikalnym zespołem architektonicznym.</li>
+                        <li><strong>Plac Niepodległości i Czerwony Kościół:</strong> Serce miasta z podziemnym kompleksem handlowym.</li>
+                        <li><strong>Wrota Mińska:</strong> Bliźniacze 11-piętrowe wieże naprzeciwko dworca kolejowego.</li>
+                    </ul>
+                </li>
+            </ol>
+        </section>
+
+        <section id="lista-miejsc-section">
+            <h2>Zaplanuj swój spacer po Mińsku &ndash; Interaktywna lista</h2>
+            <p>Dodawaj, edytuj i zarządzaj listą miejsc, które chcesz odwiedzić podczas wycieczki:</p>
+
+            <p> 
+                <button id="btn-dom-append">Dodaj miejsce na koniec</button>
+                <button id="btn-dom-insert">Wstaw priorytet na początek</button>
+                <button id="btn-dom-replace">Zamień pierwsze miejsce</button>
+                <button id="btn-dom-remove">Usuń ostatnie miejsce</button>
+            </p>
+
+            <ol id="minsk-places-list" style="background: #ffffff; padding: 15px 30px; border-radius: 8px; border: 1px solid #f799ce;">
+                <li>Troickie Przedmieście</li>
+            </ol>
+
+        </section>
+
+        <aside class="absolute-demo">
+            <h3>Wskazówka dla podróżnych</h3>
+            <p class="size-pt">Pamiętaj o wygodnym obuwiu – trasa spacerowa liczy ponad 10 kilometrów pieszo!</p>
+        </aside>
+
+        <section>
+            <details>
+                <summary><strong>Kliknij, aby rozwinąć dodatkowe informacje o biletach i komunikacji</strong></summary>
+                <p>Komunikacja miejska w Mińsku (metro, autobusy, trolejbusy) jest bardzo tania. Bilety można kupić w kioskach lub skanując kod QR w transporcie publicznym.</p>
+            </details>
+        </section>
+
+        <section class="relative-box">
+            <h2>Pliki do pobrania dla podróżnych</h2>
+            <p>Pobierz niezbędne materiały pomocnicze przed rozpoczęciem zwiedzania:</p>
+            <ul>
+                <li>
+                    <strong>Lokalny przewodnik:</strong><br>
+                    <a href="file/przewodnik.pdf" download>
+                        Pobierz krótki przewodnik turystyczny
+                    </a>
+                </li>
+                <li>
+                    <strong>Schemat metra:</strong><br>
+                    <a href="https://upload.wikimedia.org/wikipedia/commons/c/c0/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0_%D0%BB%D0%B8%D0%BD%D0%B8%D0%B9_%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B5%D0%BD%D0%B0.jpg" download="schemat_metra_minsk.jpg" target="_blank">
+                        Pobierz oficjalny schemat linii metra w Mińsku
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Zwieńczenie trasy spacerowej</h2>
+            <p>Tak prezentuje się mapa turystyczna Mińska:</p>
+            <p>
+                <img src="img/minsk.jpg" alt="Mapa turystyczna">
+            </p>
+        </section>
+
+        <section id="strefa-zdarzen-section">
+            <h2>Interaktywny Kompas Turystyczny (Śledzenie zdarzeń)</h2>
+            <p>Przesuwaj kursor myszy nad poniższym obszarem, klikaj i sprawdzaj parametry obiektu event:</p>
+
+            <div id="mouse-tracker-zone" tabindex="0" style="width: 100%; height: 120px; border: 2px dashed #f356ac; background: #ffffff; border-radius: 8px; display: flex; align-items: center; justify-content: center; cursor: pointer; text-align: center; padding: 10px; box-sizing: border-box;">
+                <strong>Najedź myszą, kliknij lub wciśnij klawisz (ALT / CTRL / SHIFT / dowolna litera) w tym obszarze!</strong>
+            </div>
+
+            <div id="event-info-display" style="margin-top: 12px; padding: 12px; background: #fff0f7; border-left: 4px solid #eb0e7c; font-family: monospace; border-radius: 4px; line-height: 1.5; box-sizing: border-box; word-wrap: break-word;">
+                Porusz myszą w powyższym obszarze, aby zobaczyć współrzędne...
+            </div>
+        </section>
+
+    </main>
+
+
+
+    <footer>
+        <p>&copy; 2026 Przewodnik po Mińsku.</p>
+    </footer>
+
+    <script src="dom_demo.js"></script>
+    <script src="events_demo.js"></script>
+
+
+</body>
+</html>

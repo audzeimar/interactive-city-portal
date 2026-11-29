@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Statystyki i cenniki w Mińsku: oficjalne taryfy transportu miejskiego Minsktrans, dane klimatyczne oraz cennik restauracji z kuchnią białoruską.">
+    <meta name="keywords" content="Mińsk statystyki, cennik Minsktrans, metro Mińsk cena, restauracje Mińsk, kuchnia białoruska cennik">
+    <title>Mińsk - Transport, Pogoda i Gastronomia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+        <header class = "fixed-header">
+        <h1>Mińsk &mdash; Serce Białorusi i miasto kontrastów</h1>
+        <nav class="css-menu">
+            <ul>
+                <li><a href="index.html">Strona główna</a>
+                    <ul>
+                        <li><a href="index.html#wprowadzenie">Sekcje strony</a>
+                            <ul>
+                                <li><a href="index.html#wprowadzenie">Klimat</a></li>
+                                <li><a href="index.html#historia">Historia</a></li>
+                                <li><a href="index.html#ciekawostki">Ciekawostki</a></li>
+                                <li><a href="index.html#gry-interaktywne">Mini-gry</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li><a href="place.html">Miejsca i pliki</a>
+                    <ul>
+                        <li><a href="place.html">Odkrywaj</a>
+                            <ul>
+                                <li><a href="place.html#plan">Plan spaceru</a></li>
+                                <li><a href="place.html#pliki">Pliki do pobrania</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li><a href="stats.html">Statystyki i tabele</a>
+                    <ul>
+                        <li><a href="stats.html#klimat">Dane</a>
+                            <ul>
+                                <li><a href="stats.html#klimat">Klimat</a></li>
+                                <li><a href="stats.html#transport">Transport</a></li>
+                                <li><a href="stats.html#restauracje">Restauracje</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li><a href="contact.html">Kontakt</a>
+                    <ul>
+                        <li><a href="contact.html">Formularze</a>
+                            <ul>
+                                <li><a href="contact.html">Dane osobowe</a></li>
+                                <li><a href="survey.html">Ankieta turystyczna</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <section id="personalization-style-section" class="style-panel">
+            <h2>Personalizacja wyglądu strony</h2>
+            <p>Dostosuj motyw kolorystyczny oraz czcionkę przewodnika po Mińsku:</p>
+    
+            <div class="theme-controls">
+                <div class="control-group">
+                    <label for="theme-bg-color">Kolor tła:</label>
+                    <select id="theme-bg-color">
+                        <option value="#ffeaf4">Domyślny</option>
+                        <option value="#ffffff">Czysty biały</option>
+                        <option value="#5a86cb">Niebieski</option>
+                        <option value="#3a0022">Wiśniowy</option>
+                    </select>
+                </div>
+
+                <div class="control-group">
+                    <label for="theme-text-color">Kolor tekstu:</label>
+                    <select id="theme-text-color">
+                        <option value="#3a0022">Domyślny</option>
+                        <option value="#5a86cb">Niebieski</option>
+                        <option value="#850052">Ciemnoróżowy</option>
+                    </select>
+                </div>
+
+                <div class="control-group">
+                    <label for="theme-font-family">Czcionka:</label>
+                    <select id="theme-font-family">
+                        <option value="Arial, Helvetica, sans-serif">Nowoczesna</option>
+                        <option value="Georgia, serif">Elegancka</option>
+                        <option value="'Trebuchet MS', sans-serif">Lekka</option>
+                        <option value="'Courier New', Courier, monospace">Maszynowa</option>
+                    </select>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>1. Średnie Temperatury i Opady</h2>
+            <p>Poniższa tabela przedstawia średnie roczne dane klimatyczne w Mińsku z podziałem na pory roku:</p>
+
+
+            <table border="1" class="styled-table">
+                <thead>
+                    <tr>
+                        <th>Pora roku</th>
+                        <th>Miesiąc</th>
+                        <th>Średnia temp. (&deg;C)</th>
+                        <th>Opady (mm)</th>
+                        <th>Uwagi klimatyczne</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td rowspan="2"><strong>Zima</strong></td>
+                        <td>Styczeń</td>
+                        <td>-4.5&deg;C</td>
+                        <td>45 mm</td>
+                        <td rowspan="2">Częste opady śniegu i mgły (ok. 67 dni w roku)</td>
+                    </tr>
+                    <tr>
+                        <td>Luty</td>
+                        <td>-3.8&deg;C</td>
+                        <td>40 mm</td>
+                    </tr>
+                    <tr>
+                        <td rowspan="2"><strong>Lato</strong></td>
+                        <td>Czerwiec</td>
+                        <td>+17.2&deg;C</td>
+                        <td>80 mm</td>
+                        <td rowspan="2">Najbardziej słoneczne miesiące w roku</td>
+                    </tr>
+                    <tr>
+                        <td>Lipiec</td>
+                        <td>+18.5&deg;C</td>
+                        <td>90 mm</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th colspan="2">Średnia / Suma roczna</th>
+                        <th>+6.7&deg;C</th>
+                        <th>690 mm</th>
+                        <th>Klimat umiarkowany</th>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+
+
+        <section>
+            <h2>2. Oficjalne taryfy transportu publicznego</h2>
+            <p>Zestawienie aktualnych opłat za przejazdy na podstawie decyzji Mińskiego Miejskiego Komitetu Wykonawczego:</p>
+
+            <table border="1" class="styled-table table-alt">
+                <thead>
+                    <tr>
+                        <th>Kategoria transportu</th>
+                        <th>Typ biletu / Trasa</th>
+                        <th>Cena (BYN)</th>
+                        <th>Miejsce zakupu / Uwagi</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td rowspan="2"><strong>Transport miejski</strong><br>(Autobusy M3, Trolejbusy, Tramwaje)</td>
+                        <td>Bilet jednorazowy (Kasa/Kiosk)</td>
+                        <td>1,10 BYN</td>
+                        <td>Punkty sprzedaży i BSM "Minsktrans"</td>
+                    </tr>
+                    <tr>
+                        <td>Bilet jednorazowy (U kierowcy)</td>
+                        <td>1,15 BYN</td>
+                        <td>Sprzedaż w salonie pojazdu</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Ekspresowy M2</strong></td>
+                        <td>Trasa № 1243-TK (Kamiennaja Horka – Żdanowicze)</td>
+                        <td>3,30 BYN</td>
+                        <td>Zakup u kierowcy w autobusie</td>
+                    </tr>
+                    <tr>
+                        <td rowspan="3"><strong>Autobusy podmiejskie</strong><br>(Stawka za 1 km)</td>
+                        <td>Kolejki zwykłe</td>
+                        <td>0,14 BYN / km</td>
+                        <td rowspan="3">Bilety czasowe na 10 dni, miesiąc oraz bilety "dni roboczych"</td>
+                    </tr>
+                    <tr>
+                        <td>Kolejki pośpieszne</td>
+                        <td>0,16 BYN / km</td>
+                    </tr>
+                    <tr>
+                        <td>Kolejki ekspresowe</td>
+                        <td>0,17 BYN / km</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th colspan="4">Informacja справочная Minsktrans: tel. (+37517) 246-97-87, infolinia 114</th>
+                    </tr>
+                </tfoot>
+            </table>
+
+            <p>Popularność korzystania z komunikacji miejskiej wśród turystów: <meter value="0.85" min="0" max="1">85%</meter></p>
+        </section>
+
+
+
+        <section>
+            <h2>3. Wybrane restauracje w Mińsku i cennik dań</h2>
+            <p>Przegląd popularnych lokali gastronomicznych wraz ze szczegółowym cennikiem wybranych specjałów:</p>
+
+            <table border="1" class="styled-table table-menu">
+                <thead>
+                    <tr>
+                        <th>Nazwa restauracji / Kawiarni</th>
+                        <th>Typ założenia / Styl</th>
+                        <th>Specjalność i Cennik dań (Tabela zagnieżdżona)</th>
+                        <th>Opcje i udogodnienia</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Kuchmistrz</strong></td>
+                        <td>Restauracja kuchni białoruskiej</td>
+                        <td>
+                            <table border="1" class="styled-table table-nested">
+                                <thead>
+                                    <tr>
+                                        <th>Pozycja menu</th>
+                                        <th>Cena (BYN)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Degustacyjny set gorący</td>
+                                        <td>60,00 BYN</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Gorąca przekąska „Kotomka”</td>
+                                        <td>12,00 BYN</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Czosnkowe sucharki do piwa</td>
+                                        <td>5,00 BYN</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </td>
+                        <td>Tradycyjna kuchnia narodowa, rezerwacja online</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Pan Chmielu</strong></td>
+                        <td>Restauracja</td>
+                        <td>
+                            <table border="1" class="styled-table table-nested">
+                                <thead>
+                                    <tr>
+                                        <th>Pozycja menu</th>
+                                        <th>Cena (BYN)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Spatel / Patelnia białoruska</td>
+                                        <td>28,00 BYN</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Duszone żeberka wieprzowe w miodzie</td>
+                                        <td>25,00 BYN</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Wołowina z grilla z grzybami leśnymi</td>
+                                        <td>30,00 BYN</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </td>
+                        <td>Dania z grilla, specjały mięsne</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Rakowski Browar</strong></td>
+                        <td>Restauracja / Browar</td>
+                        <td>
+                            <table border="1" class="styled-table table-nested">
+                                <thead>
+                                    <tr>
+                                        <th>Pozycja menu</th>
+                                        <th>Cena (BYN)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Kotlety z jelenia z musem ziemniaczanym</td>
+                                        <td>41,00 BYN</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Sznycel wieprzowy</td>
+                                        <td>38,00 BYN</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Pierś z kaczki z polentą i sos porzeczkowy</td>
+                                        <td>47,00 BYN</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </td>
+                        <td>Własny browar, strefa w historycznym centrum</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="box-model-demo">
+            <details>
+                <summary><strong>Kliknij tutaj, aby zobaczyć dodatkowe wskazówki dotyczące napiwków w restauracjach</strong></summary>
+                <p>W mińskich restauracjach standardowy napiwek wynosi zazwyczaj od 5% do 10% wartości rachunku, o ile nie został on już doliczony automatycznie do rachunku (service charge).</p>
+            </details>
+        </section>
+
+        <a name="kotwica-naglowka"></a>
+
+        <section id="inspektor-kolekcji-section">
+            <h2>Inspektor Struktury Przewodnika po Mińsku</h2>
+            <p>Sprawdź statystyki elementów załadowanych na tej podstronie:</p>
+            
+            <p>
+                <button id="btn-check-collections">Sprawdź zasoby strony</button>
+            </p>
+
+            <pre id="collections-output" style="background: #ffffff; padding: 15px; border-radius: 8px; border-left: 4px solid #ca0270; font-family: monospace; white-space: pre-wrap; display: none;"></pre>
+        </section>
+        
+    </main>
+
+    <hr class="clear-float">
+
+    <footer>
+        <p>&copy; 2026 Przewodnik po Mińsku.</p>
+    </footer>
+
+    <script src="styles_demo.js"></script>
+    <script src="collections_demo.js"></script>
+
+</body>
+</html>

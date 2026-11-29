@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dodatkowe informacje o użytkowniku i ankieta preferencji turystycznych.">
+    <meta name="keywords" content="Mińsk ankieta, dodatkowe informacje, preferencje">
+    <title>Mińsk - Dodatkowe informacje i ankieta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="fixed-header">
+        <h1>Dodatkowe informacje o użytkowniku</h1>
+        <nav class="css-menu">
+            <ul>
+                <li><a href="index.html">Strona główna</a>
+                    <ul>
+                        <li><a href="index.html#wprowadzenie">Sekcje strony</a>
+                            <ul>
+                                <li><a href="index.html#wprowadzenie">Klimat</a></li>
+                                <li><a href="index.html#historia">Historia</a></li>
+                                <li><a href="index.html#ciekawostki">Ciekawostki</a></li>
+                                <li><a href="index.html#gry-interaktywne">Mini-gry</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li><a href="place.html">Miejsca i pliki</a>
+                    <ul>
+                        <li><a href="place.html">Odkrywaj</a>
+                            <ul>
+                                <li><a href="place.html#plan">Plan spaceru</a></li>
+                                <li><a href="place.html#pliki">Pliki do pobrania</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li><a href="stats.html">Statystyki i tabele</a>
+                    <ul>
+                        <li><a href="stats.html#klimat">Dane</a>
+                            <ul>
+                                <li><a href="stats.html#klimat">Klimat</a></li>
+                                <li><a href="stats.html#transport">Transport</a></li>
+                                <li><a href="stats.html#restauracje">Restauracje</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li><a href="contact.html">Kontakt</a>
+                    <ul>
+                        <li><a href="contact.html">Formularze</a>
+                            <ul>
+                                <li><a href="contact.html">Dane osobowe</a></li>
+                                <li><a href="survey.html">Ankieta turystyczna</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+        <section>
+            <h2>Ankieta i preferencje turystyczne</h2>
+
+            <form action="#" method="post">
+
+                <fieldset>
+                    <legend><strong>Dodatkowe pola specjalne</strong></legend>
+                    
+                    <p>
+                        <label for="web-url">Twoja strona internetowa lub blog:</label><br>
+                        <input type="url" id="web-url" name="web_url" placeholder="https://twojastrona.pl">
+                    </p>
+
+                    <p>
+                        <label for="search-box">Czego szukasz na naszej stronie?</label><br>
+                        <input type="search" id="search-box" name="search_box" placeholder="Wpisz szukaną frazę...">
+                    </p>
+
+                    <p>
+                        <label for="fav-color">Twój ulubiony kolor:</label><br>
+                        <input type="color" id="fav-color" name="fav_color" value="#0066cc">
+                    </p>
+
+                    <p>
+                        <label for="month-trip">Preferowany miesiąc na wycieczkę:</label><br>
+                        <input type="month" id="month-trip" name="month_trip">
+                    </p>
+
+                    <p>
+                        <label for="satisfaction-range">Oceń nasz przewodnik (w skali 1-10):</label><br>
+                        <input type="range" id="satisfaction-range" name="satisfaction_range" min="1" max="10" value="8">
+                    </p>
+                </fieldset>
+
+                <br>
+
+
+                <fieldset>
+                    <legend><strong>Twoje preferencje i opinie</strong></legend>
+                    
+                    <p>
+                        <label for="main-target">Najbardziej interesujący rejon Mińska: *</label><br>
+                        <select id="main-target" name="main_target" required>
+                            <option value="" disabled selected>-- Wybierz miejsce z listy --</option>
+
+                            <optgroup label="Zabytki i Stare Miasto">
+                                <option value="troickie">Troickie Przedmieście</option>
+                                <option value="ostrow">Wyspa Męstwa i Smutku (Ostrów Łez)</option>
+                                <option value="katedra">Katedra Świętego Ducha i Górne Miasto</option>
+                            </optgroup>
+
+                            <optgroup label="Architektura i Nowoczesność">
+                                <option value="prospekt">Prospekt Niepodległości</option>
+                                <option value="biblioteka">Biblioteka Narodowa Białorusi</option>
+                                <option value="oktiabrskaja">Ulica Oktiabrskaja (Sztuka uliczna)</option>
+                            </optgroup>
+
+                        </select>
+                    </p>
+
+                    <p>
+                        <strong>Czy odwiedziłeś już wcześniej Mińsk? *</strong><br>
+                        <input type="radio" id="first-time" name="visited_before" value="nie" checked>
+                        <label for="first-time">Nie, to będzie moja pierwsza wizyta</label><br>
+                        
+                        <input type="radio" id="returned" name="visited_before" value="tak">
+                        <label for="returned">Tak, byłem już w Mińsku w przeszłości</label>
+                    </p>
+
+                    <p>
+                        <strong>Co najbardziej interesuje Cię w przewodniku? (można zaznaczyć kilka):</strong><br>
+                        <input type="checkbox" id="cat-food" name="interests[]" value="kuchnia">
+                        <label for="cat-food">Kuchnia tradycyjna i restauracje</label><br>
+
+                        <input type="checkbox" id="cat-museums" name="interests[]" value="muzea">
+                        <label for="cat-museums">Muzea i miejsca historyczne</label><br>
+
+                        <input type="checkbox" id="cat-nature" name="interests[]" value="natura">
+                        <label for="cat-nature">Parki, tereny zielone i Świsłocz</label><br>
+
+                        <input type="checkbox" id="cat-shopping" name="interests[]" value="zakupy">
+                        <label for="cat-shopping">Zakupy, pamiątki i lokalne targi</label>
+                    </p>
+
+                    <p>
+                        <label for="comments">Twoje uwagi lub pytania do autorów strony (max 200 znaków):</label><br>
+                        <textarea id="comments" name="comments" rows="4" cols="50" maxlength="200" placeholder="Wpisz tu swoje uwagi dotyczące witryny..."></textarea>
+                    </p>
+                </fieldset>
+
+                <br>
+
+                <p>
+                    <button type="submit">Zapisz ankietę</button>
+                    &nbsp;
+                    <button type="reset">Wyczyść dane</button>
+                </p>
+
+            </form>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 Przewodnik po Mińsku.</p>
+    </footer>
+
+</body>
+</html>

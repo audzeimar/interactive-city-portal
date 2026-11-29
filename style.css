@@ -1,0 +1,502 @@
+@charset "UTF-8";
+
+
+/* 2. TRZY METODY OSADZANIA CSS:
+zewn. <link rel="stylesheet"> w każdym HTML), wewn. - blok <style> w <head> (contact.html: .format-hint), 
+inline - atrybut style="" (index.html: #panel-statusu, #wynik-sumowania) */
+
+html {
+    scroll-padding-top: 220px; 
+}
+
+/* 7. FORMATOWANIE TEKSTU: font-family, line-height, weight, style, variant */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;   
+    line-height: 1.6;                            
+    margin: 0;
+    padding: 0;
+    padding-top: 200px;                          
+    background-color: #ffeaf4;
+    color: #3a0022;
+    min-height: 100vh;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+
+h1 {
+    font-weight: bold;          
+    font-style: italic;         
+    font-variant: small-caps;   
+    text-align: center;
+    margin: 0 0 10px 0;
+}
+
+h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: bold;
+    font-style: normal;
+    font-variant: normal;
+    color: #b30062;
+    /* 4. skrócony zapis background: kolor, repeat, position / size */
+    background: linear-gradient(90deg, #eb0e7c, #f799ce) no-repeat left bottom / 120px 4px;
+    padding-bottom: 8px;
+}
+
+h3 {
+    font-style: oblique;
+    color: #ca0270;
+}
+
+/* akapity nie rozciągają się na cały ekran */
+main p {
+    max-width: 100ch;
+}
+
+/* 3. ZMIANA WIELKOŚCI TEKSTU (w index.html) */
+.size-px   { font-size: 16px;  }   /* px  - stała wielkość  */
+.size-em   { font-size: 1.2em; }   /* em  - względem rodzica  */
+.size-pt   { font-size: 14pt;  }   /* pt  - typograficzna jednostka  */
+.size-perc { font-size: 120%;  }   /* %   - względem rodzica, jak em */
+
+/*  4. TŁO */
+
+/* strona place.html: gradient rozciągnięty  */
+.bg-demo {                                       
+    background-image: linear-gradient(135deg, #ffc2e2 10%, #f356ac 100%); 
+    background-repeat: no-repeat;                                     
+    background-position: center top;                                   
+    background-attachment: fixed;                                      
+    background-size: 100% ;                                        
+}
+
+/* skrócony zapis background */
+header {
+    background: #eb0e7c linear-gradient(90deg, #eb0e7c, #ff5fae) no-repeat;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+}
+
+/* stopka */
+footer {
+    background: #eb0e7c radial-gradient(circle, rgba(255,255,255,.35) 2px, transparent 3px) repeat-x left top / 24px 24px;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px 20px;
+    margin-top: 30px;
+}
+footer p { margin: 10px auto; max-width: none; }
+
+/* rozwijane szczegóły: pasek powtarzany tylko w pionie (place.html (bilety i komunikacja)) */
+details {
+    background-image: linear-gradient(#f356ac 60%, transparent 60%);
+    background-repeat: repeat-y;
+    background-position: left top;
+    background-size: 8px 24px;
+    padding-left: 18px;
+}
+summary { cursor: pointer; }
+
+/* 6. BOX-MODEL I POZYCJONOWANIE */
+
+/* 8. border-width, border-style, border-color (zapis rozdzielny) (napiwki w stars.html) */
+.box-model-demo {
+    width: 400px;
+    height: 150px;
+    margin: 20px auto;
+    padding: 10px;
+    border-width: 2px;
+    border-style: dashed;
+    border-color: #b30062;
+    float: left;               /* opływanie tekstem */
+    background-color: #fff0f7;
+    overflow: auto;
+}
+
+.clear-float { clear: both; }  /* kończy działanie float, przed stopką w stats.html */
+
+/* static - domyślne, zgodne z przepływem dokumentu */
+.static-element {
+    position: static;
+    background-color: #ffb6d9;
+    background-image: linear-gradient(90deg, #ff9fcf 50%, transparent 50%);
+    background-repeat: repeat-x;
+    background-size: 40px 50vh;
+    background-position: left top;
+    background-attachment: fixed;
+}
+
+/* relative - przesunięcie względem swojego normalnego miejsca */
+.relative-box {
+    position: relative;
+    top: 10px;
+    left: 10px;
+    right: auto;
+    bottom: auto;
+}
+
+/* absolute - względem najbliższego pozycjonowanego przodka (main na place.html) */
+.absolute-demo {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    max-width: 300px;
+    max-height: 150px;
+    background: pink;
+    padding: 10px;
+    padding-bottom: 30px;  /* miejsce na przycisk zamykania */
+    border: 2px solid #d80479;
+}
+.bg-demo main {
+    position: relative;      /* punkt odniesienia dla .absolute-demo */
+    padding-bottom: 200px;   /* miejsce na element absolutny */
+}
+
+/* fixed - przyklejony do okna przeglądarki */
+.fixed-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    box-sizing: border-box;
+    box-shadow: 0 3px 10px rgba(133, 0, 82, .4);
+}
+
+main {
+    flex: 1;                 /* main wypełnia wolne miejsce i spycha stopkę na dół */
+    width: 100%;
+    box-sizing: border-box;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+hr {
+    border: 0;
+    border-top: 2px solid #f356ac;
+    margin: 20px 0;
+}
+
+/*  5. SELEKTORY  */
+
+#ciekawostki {                                  /* identyfikator */
+    background-image: url('img/pink.jpg');
+    background-color: #f799ce;                  /* zapas, gdy obrazu brak */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;               /* efekt parallax */
+    padding: 30px;
+    border: 1px solid #ee0183;
+    border-radius: 8px;
+}
+#ciekawostki p {                                /* id + zagnieżdżenie: czytelność na obrazie */
+    background-color: rgba(255, 255, 255, .8);
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+
+.text-demo {                                    /* klasa */
+    padding: 20px;
+}
+.text-demo p {                                  /* zagnieżdżenie */
+    color: #444;
+    line-height: 1.8;
+}
+
+main > section,                                 /* bezpośrednie dziecko (>) + grupowanie (,) */
+article > section {
+    margin-bottom: 25px;
+    background-color: rgba(255, 255, 255, .82);
+    padding: 20px;
+    border: 1px solid #f799ce;
+    border-radius: 8px;
+}
+
+h2 + p {                                        /* sąsiad bezpośredni (+) */
+    border-left: 4px solid #f356ac;
+    padding-left: 12px;
+}
+h3 ~ p {                                        /* sąsiad ogólny (~) */
+    font-style: italic;
+}
+
+/* selektory atrybutów: pola tekstowe formularzy */
+input[type="text"], input[type="email"], input[type="tel"],
+input[type="url"], input[type="search"], input[type="month"],
+input[list], select, textarea {
+    border: 1px solid #f356ac;
+    border-radius: 4px;
+    padding: 6px 8px;
+    font-family: inherit;
+}
+
+/* 8. OBRAMOWANIE: border-width / border-style / border-color */
+fieldset {
+    border-width: 2px;
+    border-style: solid;
+    border-color: #f356ac;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, .6);
+}
+legend { color: #b30062; padding: 0 8px; }
+
+/* 9. STYLOWANIE TABEL (stats.html) */
+
+/* wariant podstawowy */
+.styled-table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;                 /* łączenie obramowań */
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    background-color: #fff;
+}
+.styled-table th, .styled-table td {
+    padding: 12px 15px;
+    border: 1px solid #f799ce;
+    text-align: left;
+    vertical-align: top;
+}
+.styled-table thead {
+    background-color: #eb0e7c;
+    color: #ffffff;
+}
+.styled-table tfoot th {
+    background-color: #f799ce;
+    color: #4a002b;
+}
+.styled-table td[rowspan] {                    /* selektor atrybutu: komórki scalone */
+    background-color: #ffd6ea;
+}
+
+/* paski zebry i podświetlenie wiersza */
+.styled-table tbody tr:nth-child(even) { background-color: #fff0f7; }
+.styled-table tbody tr:nth-last-child(1) { border-bottom: 3px solid #eb0e7c; }
+.styled-table tbody tr:hover { background-color: #ffc2e2; }
+
+/* wariant 2: tabela taryf - ciemniejszy nagłówek, szersza */
+.table-alt { width: 95%; }
+.table-alt thead { background-color: #b30062; }
+
+/* wariant 3: tabela restauracji - najciemniejszy nagłówek, zdjęte paski */
+.table-menu { width: 95%; }
+.table-menu thead { background-color: #850052; }
+
+/* wariant 4: tabela zagnieżdżona - bez cienia, lekki nagłówek */
+.table-nested {
+    width: 100%;
+    margin: 0;
+    box-shadow: none;
+}
+/* table-nested: małe tabele z cennikiem dań wewnątrz komórek tabeli restauracji (stats.html) */
+.table-nested thead { background-color: #f356ac; }
+
+/* 12. MENU ROZWIJANE CSS (3 poziomy) */
+
+.css-menu {
+    background: #f84398;
+    display: inline-block;
+    width: 100%;
+    margin-top: 10px;
+}
+.css-menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.css-menu > ul > li {
+    float: left;
+    position: relative;
+}
+.css-menu a {
+    display: block;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* poziomy 2 i 3 ukryte */
+.css-menu ul ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #f799ce;
+    min-width: 200px;
+    z-index: 1000;
+    text-align: left;
+}
+/* pokaż po najechaniu */
+.css-menu ul li:hover > ul { display: block; }
+
+/* poziom 3 rozwija się w prawo */
+.css-menu ul ul li { position: relative; }
+.css-menu ul ul ul {
+    top: 0;
+    left: 100%;
+    background: #fbb6d8;
+}
+
+/* stylowanie JS */
+
+button {
+    background-color: #ca0270;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+button:hover { background-color: #850052; }
+
+#wynik-sumowania {
+    font-size: 1.2em;
+    padding: 10px;
+    background-color: #ffe0f0;
+    border: 1px dashed #b30062;
+    display: inline-block;
+}
+#wynik-sumowania:empty { display: none; }
+
+#panel-statusu {
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+    border-radius: 4px;
+}
+
+/* 11. PSEUDOKLASY */
+
+/* linki: :link :visited :hover :active (kolejność LVHA ma znaczenie) */
+a:link    { color: #c2006b; }
+a:visited { color: #7a2a8c; }
+a:hover   { color: #ff1493; text-decoration: underline; }
+a:active  { color: #ff9900; }
+
+/* linki w menu muszą pozostać białe (wyższa specyficzność niż a:link) - Nadpisuje kolory linków powyżej tylko w menu nawigacji (każda podstrona) */
+.css-menu a:link, .css-menu a:visited { color: #ffffff; }
+.css-menu a:hover  { background: #f356ac; color: #ffffff; text-decoration: none; }
+.css-menu a:active { color: #fff3a0; }
+
+/* formularze: :focus :enabled :disabled :required :checked */
+input:focus    { border: 2px solid #eb0e7c; outline: none; background: #ffe0f0; }
+input:enabled  { background-color: #ffffff; }
+input:disabled { background-color: #dddddd; cursor: not-allowed; border: 1px solid #999; }
+input:required { border-left: 4px solid #d10053; }
+input:checked + label { font-weight: bold; color: #b30062; }
+
+/* struktura dokumentu */
+p:empty { display: none; }                                 /* :empty - ukrywa puste akapity */
+main ul li:first-child { font-weight: bold; }              /* :first-child */
+main ul li:last-child  { font-style: italic; }             /* :last-child */
+section p:last-of-type { border-bottom: 1px dotted #f356ac; padding-bottom: 10px; } /* :last-of-type */
+.only-child-box p:only-child {                             /* :only-child */
+    background: #ffd6ea;
+    padding: 10px;
+    border: 1px solid #ca0270;
+}
+
+/* :not() - wszystkie div poza .absolute-demo */
+div:not(.absolute-demo) { border-radius: 4px; }
+
+/* :target - element wskazany kotwicą z adresu URL (#id) */
+:target { background-color: #fff3a0; border: 2px dashed #eb0e7c; padding: 10px; }
+#ciekawostki:target { box-shadow: 0 0 0 4px #fff3a0, 0 0 18px #eb0e7c; }
+
+/* :first - pierwsza strona wydruku */
+@page :first { margin: 2cm; }
+
+/* 10. REGUŁA @media */
+
+/* duże ekrany */
+@media screen and (min-width: 1200px) {
+    main { max-width: 1100px; }
+}
+
+/* telefony i małe tablety */
+@media screen and (max-width: 768px) {
+    body {
+        font-size: 14px;
+        padding-top: 0;
+    }
+    .fixed-header { position: static; }
+    .box-model-demo {
+        width: 100%;
+        float: none;
+        box-sizing: border-box;
+    }
+    .absolute-demo {
+        position: static;
+        max-width: none;
+        margin-top: 20px;
+    }
+    .bg-demo main { padding-bottom: 20px; }
+    .relative-box { left: 0; }
+    .css-menu > ul > li {
+        float: none;
+        width: 100%;
+    }
+    .css-menu ul ul { position: static; }
+    .css-menu ul ul ul { left: 0; }
+    .styled-table, .table-alt, .table-menu { width: 100%; }
+    .styled-table th, .styled-table td { padding: 8px; }
+    main { overflow-x: auto; }
+    button {
+        width: 100%;
+        margin: 5px 0;
+    }
+}
+
+/* wydruk */
+@media print {
+    .css-menu, button { display: none; }
+    .fixed-header { position: static; box-shadow: none; }
+    body { padding-top: 0; background: #ffffff; color: #000000; }
+}
+
+/* to dla 7 listy */
+.style-panel {
+    background-color: rgba(255, 255, 255, 0.9);
+    border: 1px solid #f799ce;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.theme-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.control-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.control-group label {
+    font-weight: bold;
+    color: #b30062;
+}
+
+.control-group select {
+    background-color: #fff0f7;
+    border: 1px solid #f356ac;
+    color: #3a0022;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.control-group select:focus {
+    border-color: #eb0e7c;
+    outline: none;
+    background-color: #ffe0f0;
+}

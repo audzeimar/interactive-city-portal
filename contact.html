@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ankieta turystyczna i kontakt. Podziel się swoją opinią o Mińsku i odbierz bezpłatne materiały turystyczne.">
+    <meta name="keywords" content="Mińsk ankieta, mińsk opinie, przewodnik mińsk, formularz kontaktowy">
+    <title>Mińsk - Ankieta turystyczna i kontakt</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .format-hint {
+            color: #666;
+            font-size: 0.9em;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- kotwica dla zadania -->
+    <a name="naglowek-kontakt"></a>
+
+    <header class="fixed-header">
+        <h1>Formularz osobowy</h1>
+        <nav class="css-menu">
+            <ul>
+                <li><a href="index.html">Strona główna</a>
+                    <ul>
+                        <li><a href="index.html#wprowadzenie">Sekcje strony</a>
+                            <ul>
+                                <li><a href="index.html#wprowadzenie">Klimat</a></li>
+                                <li><a href="index.html#historia">Historia</a></li>
+                                <li><a href="index.html#ciekawostki">Ciekawostki</a></li>
+                                <li><a href="index.html#gry-interaktywne">Mini-gry</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li><a href="place.html">Miejsca i pliki</a>
+                    <ul>
+                        <li><a href="place.html">Odkrywaj</a>
+                            <ul>
+                                <li><a href="place.html#plan">Plan spaceru</a></li>
+                                <li><a href="place.html#pliki">Pliki do pobrania</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li><a href="stats.html">Statystyki i tabele</a>
+                    <ul>
+                        <li><a href="stats.html#klimat">Dane</a>
+                            <ul>
+                                <li><a href="stats.html#klimat">Klimat</a></li>
+                                <li><a href="stats.html#transport">Transport</a></li>
+                                <li><a href="stats.html#restauracje">Restauracje</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li><a href="contact.html">Kontakt</a>
+                    <ul>
+                        <li><a href="contact.html">Formularze</a>
+                            <ul>
+                                <li><a href="contact.html">Dane osobowe</a></li>
+                                <li><a href="survey.html">Ankieta turystyczna</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Dane osobowe uczestnika</h2>
+            <p>Informacje w jakim formacie powinny być pola wypełniane są umieszczone po prawej stronie za polem tekstowym.</p>
+
+            <div id="form-help-box" style="display: none; padding: 10px; background: #fff3a0; border: 1px solid #eb0e7c; font-weight: bold; margin-bottom: 15px; border-radius: 4px; color: #3a0022;"></div>
+            <form id="contact-form-main" name="contact-form-main" action="survey.html" method="get" autocomplete="on">
+                <fieldset>
+                    <legend><strong>Krok 1: Dane osobowe i kontakt</strong></legend>
+                    
+                    <p>
+                        <label for="name">Imię lub pseudonim:</label><br>
+                        <input type="text" id="name" name="name" autofocus placeholder="np. Jan">
+                        <span class="format-hint">(Tylko litery)</span>
+                    </p>
+
+                    <p>
+                        <label for="surname">Nazwisko: *</label><br>
+                        <input type="text" id="surname" name="surname" required placeholder="np. Kowalski">
+                        <span class="format-hint">(Tylko litery, wymagane)</span>
+                    </p>
+
+                    <p>
+                        <label for="birth-month">Miesiąc urodzin:</label><br>
+                        <input list="lista-miesiecy" id="birth-month" name="birth_month" placeholder="Wybierz miesiąc">
+                        <datalist id="lista-miesiecy">
+                            <option value="Styczeń">
+                            <option value="Luty">
+                            <option value="Marzec">
+                            <option value="Kwiecień">
+                            <option value="Maj">
+                            <option value="Czerwiec">
+                            <option value="Lipiec">
+                            <option value="Sierpień">
+                            <option value="Wrzesień">
+                            <option value="Październik">
+                            <option value="Listopad">
+                            <option value="Grudzień">
+                        </datalist>
+                        <span class="format-hint">(Wybierz z listy)</span>
+                    </p>
+
+                    <p>
+                        <label for="email">Adres e-mail: *</label><br>
+                        <input type="email" id="email" name="email" placeholder="np. jan.kowalski@example.com" required>
+                        <span class="format-hint">(Format: nazwa@domena.pl, wymagane)</span>
+                    </p>
+
+                    <p>
+                        <label for="phone">Telefon:</label><br>
+                        <input type="tel" id="phone" name="phone" pattern="\+[0-9]{2} [0-9]{3}-[0-9]{3}-[0-9]{3}" placeholder="+48 123-456-789">
+                        <span class="format-hint">(Format: +XX XXX-XXX-XXX)</span>
+                    </p>
+
+                    <p>
+                        <label for="country">Kraj:</label><br>
+                        <input type="text" id="country" name="country" value="Polska" disabled>
+                        <span class="format-hint">(Pole niedostępne do edycji)</span>
+                    </p>
+                </fieldset>
+
+                <br>
+
+                <p>
+                    <button type="submit">Przejdź dalej / Wyślij</button>
+                    &nbsp;
+                    <button type="reset">Wyczyść dane</button>
+                </p>
+
+            </form>
+        </section>
+
+        <section id="inspektor-kolekcji-section">
+            <h2>Inspektor Kolekcji HTML</h2>
+            <p>
+                <button id="btn-check-collections">Sprawdź zasoby tej podstrony</button>
+            </p>
+
+            <pre id="collections-output" style="background: #ffffff; padding: 15px; border-radius: 8px; border-left: 4px solid #ca0270; font-family: monospace; white-space: pre-wrap; display: none;"></pre>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Przewodnik po Mińsku.</p>
+    </footer>
+
+    <script src="collections_demo.js"></script>
+    <script src="forms_demo.js"></script>
+
+</body>
+</html>
